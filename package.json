@@ -1,0 +1,13 @@
+{
+  "name": "finance-magazine-system",
+  "version": "1.0.0",
+  "description": "精品财经杂志软件系统",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "build:backend": "cd backend && npm run build",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "start:backend": "cd backend && npm start",
+    "build": "npm run build:backend && npm run build:frontend"
+  }
+}
